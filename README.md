@@ -28,7 +28,8 @@ I am currently learning coding and will upload more apps and games that I will m
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=smoke-mp3&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=smoke-mp3&style=plastic)
+
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
